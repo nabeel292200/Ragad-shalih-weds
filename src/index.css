@@ -1,6 +1,6 @@
 
 /* ============================================================
-   T&A — DESIGN TOKENS
+   DESIGN TOKENS
    ============================================================ */
 :root{
   --ivory:#FCFAF6;
@@ -1054,3 +1054,45 @@ a{color:inherit; text-decoration:none;}
 html, body { background: var(--beige); }
 footer#footer { display: block; margin: 0; padding: 0; }
 footer#footer img { display: block; }
+
+/* ---- Invitation text over the hero artwork (sized in container units so it scales with the artwork) ---- */
+#hero{ container-type: inline-size; }
+.invite{ position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; text-align:center; padding:9cqw 22cqw 0; line-height:1.35; color:#5a4632; }
+:where(.invite) :is(p,h1,h2){ margin:0; max-width:100%; overflow-wrap:break-word; text-wrap:balance; }
+.invite svg{ display:block; height:auto; }
+.inv-bismillah{ font-family:'Amiri','Traditional Arabic',serif; font-weight:700; font-size:max(19px,5.2cqw); line-height:1.9; color:#9a7034; direction:rtl; unicode-bidi:isolate; white-space:nowrap; }
+.inv-opening{ font-family:var(--display); font-style:italic; font-weight:500; font-size:max(12px,3.05cqw); margin-top:.4cqw; }
+.inv-divider{ width:40cqw; margin:3.6cqw 0 3.8cqw; }
+.inv-parents{ font-family:var(--display); font-weight:600; font-size:max(13px,3.4cqw); line-height:1.25; color:#4a3826; }
+.inv-address{ font-family:var(--body); font-weight:400; font-size:max(9.5px,2.05cqw); letter-spacing:.06em; margin-top:1.1cqw; }
+.inv-message{ font-family:var(--display); font-style:italic; font-weight:500; font-size:max(12px,3.05cqw); margin-top:4.4cqw; }
+.inv-name{ font-family:'Cinzel',var(--display); font-weight:500; font-size:max(19px,5.6cqw); line-height:1.2; white-space:nowrap; max-width:none; letter-spacing:.01em; background:linear-gradient(180deg,#b48a45 0%,#94672a 55%,#7c5420 100%); -webkit-background-clip:text; background-clip:text; color:transparent; margin-top:4.6cqw; }
+h2.inv-name{ margin-top:0; }
+.inv-family{ font-family:var(--display); font-weight:500; font-size:max(12px,2.95cqw); line-height:1.3; margin-top:.9cqw; }
+.inv-lineage{ display:flex; flex-direction:column; align-items:center; margin-top:1.2cqw; }
+.inv-lineage-lead{ font-family:var(--display); font-style:italic; font-weight:500; font-size:max(12px,3cqw); color:#9a7034; }
+.inv-lineage-names{ font-family:var(--display); font-weight:600; font-size:max(13px,3.3cqw); line-height:1.3; color:#4a3826; text-wrap:balance; }
+.inv-heart{ width:40cqw; margin:3.2cqw 0 2.2cqw; }
+@media (max-width:359px){
+  .invite{ padding-left:20cqw; padding-right:20cqw; }
+  .inv-bismillah{ font-size:17px; } .inv-opening,.inv-message{ font-size:11px; } .inv-parents{ font-size:12px; }
+  .inv-address{ font-size:8.5px; } .inv-family{ font-size:11px; } .inv-name{ font-size:5.8cqw; }
+  .inv-divider{ margin:2.4cqw 0 2.6cqw; } .inv-message,.inv-name{ margin-top:3.2cqw; } .inv-heart{ margin:2.2cqw 0 1.4cqw; }
+}
+[hidden]{ display:none !important; }
+
+
+
+/* ---- Sponsors ---- */
+#sponsors{ background:#f7ece4 url(/assets/hero-invitation.jpg) center/cover no-repeat; container-type:inline-size; padding:12cqw 0; display:flex; justify-content:center; }
+.sp-inner{ width:min(100%,620px); padding:0 21cqw; text-align:center; display:flex; flex-direction:column; align-items:center; }
+.sp-eyebrow{ font-family:var(--body); font-size:clamp(8px,2.1cqw,11px); letter-spacing:.3em; text-transform:uppercase; color:var(--rose); }
+.sp-title{ font-family:var(--display); font-style:italic; font-weight:500; font-size:clamp(1.9rem,8.5cqw,3rem); color:#7c5420; margin:2cqw 0 0; line-height:1.1; }
+.sp-rule{ width:90px; height:1px; background:linear-gradient(90deg,transparent,#b48a45,transparent); margin:4cqw 0 7cqw; }
+.sp-main{ display:flex; align-items:center; justify-content:center; width:100%; gap:5cqw; }
+.sp-brand{ flex:1; display:flex; justify-content:center; }
+.sp-brand img{ width:min(100%,150px); height:auto; }
+.sp-vline{ align-self:stretch; width:1px; background:linear-gradient(180deg,transparent,rgba(169,118,58,.6),transparent); }
+.sp-sub{ display:grid; grid-template-columns:1fr 1fr; gap:5cqw 6cqw; align-items:center; justify-items:center; width:100%; margin-top:8cqw; padding-top:7cqw; border-top:1px solid rgba(169,118,58,.3); }
+.sp-sub img{ width:min(100%,140px); max-height:36px; object-fit:contain; height:auto; }
+
