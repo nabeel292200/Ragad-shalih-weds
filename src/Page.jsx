@@ -22,7 +22,7 @@ export default function Page() {
 
 
 
-<div id="site"><section id="hero" className="banner-section"><img className="banner-img" src="assets/hero-invitation.jpg?v=2" alt="" aria-hidden="true" />
+<div id="site"><section id="hero" className="banner-section"><img className="banner-img" src="assets/hero-invitation.jpg?v=3" alt="" aria-hidden="true" />
 <div className="cover">
   <p className="cv-bismillah" lang="ar" dir="rtl" data-fade="">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
   <svg className="inv-divider" viewBox="0 0 300 20" aria-hidden="true" data-fade=""><path d="M10 10H125M175 10H290" stroke="#b48a45" strokeWidth="1"/><path d="M150 2L158 10L150 18L142 10Z" fill="none" stroke="#b48a45" strokeWidth="1.2"/><circle cx="132" cy="10" r="2" fill="#b48a45"/><circle cx="168" cy="10" r="2" fill="#b48a45"/></svg>
@@ -35,7 +35,7 @@ export default function Page() {
   <p className="cv-time" data-fade="">6:00 PM onwards</p>
 </div>
 <div className="scroll-cue"><span>Scroll</span><span className="line"></span></div></section>
-<section id="invitation" className="banner-section section"><img className="banner-img" src="assets/hero-invitation.jpg?v=2" alt="" aria-hidden="true" />
+<section id="invitation" className="banner-section section"><img className="banner-img" src="assets/hero-invitation.jpg?v=3" alt="" aria-hidden="true" />
 <div className="invite">
   <p className="inv-opening" data-fade="">In the name of Allah, The Most Gracious and The Most Merciful</p>
   <svg className="inv-divider" viewBox="0 0 300 20" aria-hidden="true" data-fade=""><path d="M10 10H125M175 10H290" stroke="#b48a45" strokeWidth="1"/><path d="M150 2L158 10L150 18L142 10Z" fill="none" stroke="#b48a45" strokeWidth="1.2"/><circle cx="132" cy="10" r="2" fill="#b48a45"/><circle cx="168" cy="10" r="2" fill="#b48a45"/></svg>
@@ -71,7 +71,7 @@ export default function Page() {
 </div>
 </div></section>
 
-<footer id="footer" className="banner-section"><img className="banner-img" src="assets/footer.jpg?v=2" alt="Thank you for celebrating with us" /></footer>
+<footer id="footer" className="banner-section"><img className="banner-img" src="assets/footer.jpg?v=3" alt="Thank you for celebrating with us" /></footer>
 
 <audio id="bgMusic" src="assets/wedding-song.mp3?v=2" loop preload="auto"></audio>
 
